@@ -1,0 +1,25 @@
+# Binaries
+telegramfuse
+
+# Session and config (SENSITIVE)
+telegram_session.dat
+.telegramfs_config.json
+
+# Database
+*.db
+
+# Cache directory
+.telegramfs_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Mount point
+telegramfs/
